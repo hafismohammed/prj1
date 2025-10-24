@@ -1,0 +1,78 @@
+
+.upload-box{
+font-family: "DM Sans", sans-serif;
+background:#FAFCFE;
+text-align: center;
+border-radius: 12px;
+padding: 20px 20px 20px 20px;
+border: 1px dotted #B2BAD0;
+}
+
+.upload-box label{
+color: #4318FF;
+font-weight: 600;
+}
+
+.fa-upload{
+color:#4318FF ;
+width: 24px;
+height: 28px;
+}
+
+.upload-box p{
+font-family: "DM Sans", sans-serif;
+color: #8F9BBA;
+font-weight: 700;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: -2%;
+text-align: center;
+
+}
+
+h5{
+    font-family: "DM Sans", sans-serif;
+    color: #2B3674;
+    font-weight: 700;
+    font-size: 24px;
+    padding-left: 20px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.head-content{
+    background: #FBE7A5;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#colo{
+    padding-top: 20px;
+}
+
+#exampleColorInput{
+    width: 342px;
+}
+
+#templ{
+    display: flex;
+    justify-content: space-between;
+}
+
+#first{
+    border: 30px solid #E9EDF2;
+} 
+
+#second{
+    border: 30px solid #E9EDF2;
+}
+
+#footer{
+    border: 30px solid#E9EDF2;
+    border-radius: 20px;
+    padding-bottom: 15px;
+}
+
+.btn-primary{
+    border-radius: 16px;
+}
